@@ -1,0 +1,48 @@
+=== gcc -O0 ===
+Input: 42
+Expected difference: 10
+Bad clobber: 10
+Good clobber: 10
+Bad version: PASS
+Good version: PASS
+
+=== gcc -O2 ===
+Input: 42
+Expected difference: 10
+Bad clobber: 0
+Good clobber: 10
+Bad version: FAIL
+Good version: PASS
+
+=== gcc -O3 ===
+Input: 42
+Expected difference: 10
+Bad clobber: 0
+Good clobber: 10
+Bad version: FAIL
+Good version: PASS
+
+=== clang -O0 ===
+Input: 42
+Expected difference: 10
+Bad clobber: 10
+Good clobber: 10
+Bad version: PASS
+Good version: PASS
+
+=== clang -O2 ===
+Input: 42
+Expected difference: 10
+Bad clobber: 10
+Good clobber: 10
+Bad version: PASS
+Good version: PASS
+
+=== clang -O3 ===
+Input: 42
+Expected difference: 10
+Bad clobber: 10
+Good clobber: 10
+Bad version: PASS
+Good version: PASS
+

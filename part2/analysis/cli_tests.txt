@@ -1,0 +1,60 @@
+PASS: asm: empty matrix
+PASS: asm: empty product
+PASS: asm: single element
+PASS: asm: single product
+PASS: asm: ordinary trace
+PASS: asm: ld > n
+PASS: asm: padded product
+PASS: asm: INT32_MIN
+PASS: asm: INT32_MAX
+PASS: asm: 128-bit product
+PASS: asm: full int32 range
+PASS: inline: empty matrix
+PASS: inline: empty product
+PASS: inline: single element
+PASS: inline: single product
+PASS: inline: ordinary trace
+PASS: inline: ld > n
+PASS: inline: padded product
+PASS: inline: INT32_MIN
+PASS: inline: INT32_MAX
+PASS: inline: 128-bit product
+PASS: inline: full int32 range
+PASS: ref: empty matrix
+PASS: ref: empty product
+PASS: ref: single element
+PASS: ref: single product
+PASS: ref: ordinary trace
+PASS: ref: ld > n
+PASS: ref: padded product
+PASS: ref: INT32_MIN
+PASS: ref: INT32_MAX
+PASS: ref: 128-bit product
+PASS: ref: full int32 range
+PASS: Non-square matrix
+PASS: Zero rows only
+PASS: Zero columns only
+PASS: Invalid ld
+PASS: Minimum greater than maximum
+PASS: Negative rows
+PASS: Negative columns
+PASS: Invalid implementation
+PASS: Unknown option
+PASS: Missing argument
+PASS: Non-numeric argument
+PASS: Invalid numeric suffix
+PASS: Value above INT32_MAX
+PASS: Value below INT32_MIN
+PASS: Invalid seed
+PASS: Seed overflow
+PASS: Dimension overflow
+PASS: Allocation element count overflow
+PASS: Allocation byte size overflow
+PASS: Trace reproducibility
+PASS: Product reproducibility
+
+--------------------------
+Total CLI tests: 54
+Passed: 54
+Failed: 0
+ALL CLI TESTS PASSED

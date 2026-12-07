@@ -1,0 +1,8 @@
+Seed: 42
+Rows: 3
+Cols: 3
+LD: 3
+Implementation: asm
+Status: LAB_OK
+Result: 15
+Processed: 3

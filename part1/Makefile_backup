@@ -1,0 +1,37 @@
+NASM = nasm
+LD = ld
+GDB = gdb
+
+NASMFLAGS = -f elf64 -g -F dwarf
+LDFLAGS = -static -no-pie
+
+SEED ?= 123456789
+
+.PHONY: all test check clean selftest FORCE
+
+all: main
+
+main.o: main.asm
+	$(NASM) $(NASMFLAGS) main.asm -o main.o
+
+main: main.o
+	$(LD) $(LDFLAGS) main.o -o main
+
+selftest.o: main.asm FORCE
+	$(NASM) $(NASMFLAGS) -DSELFTEST=1 -DSEED=$(SEED) main.asm -o selftest.o
+
+selftest: selftest.o
+	$(LD) $(LDFLAGS) selftest.o -o selftest
+
+test: main selftest
+	./main
+	./selftest
+	@echo "All internal tests passed"
+
+check: main
+	$(GDB) -q -nx -batch -x check.py ./main
+
+clean:
+	rm -f main main.o selftest selftest.o
+
+FORCE:

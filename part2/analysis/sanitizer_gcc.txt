@@ -1,0 +1,19 @@
+Seed: 42
+Completed: 10000 / 100000
+Completed: 20000 / 100000
+Completed: 30000 / 100000
+Completed: 40000 / 100000
+Completed: 50000 / 100000
+Completed: 60000 / 100000
+Completed: 70000 / 100000
+Completed: 80000 / 100000
+Completed: 90000 / 100000
+Completed: 100000 / 100000
+
+--------------------------
+Random input sets: 100000
+Trace passed: 100000
+Product passed: 100000
+Total comparisons: 200000
+Failed: 0
+ALL RANDOM TESTS PASSED

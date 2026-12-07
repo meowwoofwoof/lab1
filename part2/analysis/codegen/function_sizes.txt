@@ -1,0 +1,28 @@
+Object file                 Function                    Bytes
+-------------------------------------------------------------
+inline_clang_O0.o           trace_inline                  309
+inline_clang_O0.o           trace_product_inline          372
+inline_clang_O2.o           trace_inline                  305
+inline_clang_O2.o           trace_product_inline          441
+inline_clang_O3.o           trace_inline                  305
+inline_clang_O3.o           trace_product_inline          441
+inline_gcc_O0.o             trace_inline                  381
+inline_gcc_O0.o             trace_product_inline          551
+inline_gcc_O2.o             trace_inline                  242
+inline_gcc_O2.o             trace_product_inline          425
+inline_gcc_O3.o             trace_inline                  307
+inline_gcc_O3.o             trace_product_inline          519
+reference_clang_O0.o        trace_product_ref             462
+reference_clang_O0.o        trace_ref                     360
+reference_clang_O2.o        trace_product_ref             409
+reference_clang_O2.o        trace_ref                     269
+reference_clang_O3.o        trace_product_ref             409
+reference_clang_O3.o        trace_ref                     269
+reference_gcc_O0.o          trace_product_ref             500
+reference_gcc_O0.o          trace_ref                     425
+reference_gcc_O2.o          trace_product_ref             412
+reference_gcc_O2.o          trace_ref                     243
+reference_gcc_O3.o          trace_product_ref             795
+reference_gcc_O3.o          trace_ref                     370
+solver.o                    trace_asm                     164
+solver.o                    trace_product_asm             317

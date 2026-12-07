@@ -1,0 +1,8 @@
+Input: 13
+Instructions: 198
+Result: 3
+Expected: 3
+Input: 4294967295
+Instructions: 198
+Result: 32
+Expected: 32

@@ -1,0 +1,19 @@
+
+reference_gcc.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <solve_c>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	b8 20 00 00 00       	mov    eax,0x20
+   9:	31 d2                	xor    edx,edx
+   b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+  10:	89 f9                	mov    ecx,edi
+  12:	d1 ef                	shr    edi,1
+  14:	83 e1 01             	and    ecx,0x1
+  17:	01 ca                	add    edx,ecx
+  19:	83 e8 01             	sub    eax,0x1
+  1c:	75 f2                	jne    10 <solve_c+0x10>
+  1e:	89 d0                	mov    eax,edx
+  20:	c3                   	ret

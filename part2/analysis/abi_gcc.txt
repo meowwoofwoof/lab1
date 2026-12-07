@@ -1,0 +1,37 @@
+=== Without callback ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+=== With callback ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+=== Empty matrices ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+=== Invalid arguments ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+------------------------
+Total ABI tests: 24
+Passed: 24
+Failed: 0
+ALL ABI TESTS PASSED

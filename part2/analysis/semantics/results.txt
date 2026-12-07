@@ -1,0 +1,102 @@
+=== gcc -O0 ===
+=== Unsigned overflow ===
+Input: 4294967295
+After addition: 0
+Unsigned check: 0
+
+=== Safe addition ===
+Safe result: 30
+Overflow detected
+Overflow detected
+
+=== Safe multiplication ===
+INT32_MAX squared: 4611686014132420609
+INT32_MIN squared: 4611686018427387904
+Signed input: 2147483647
+Signed check: 1
+
+=== gcc -O2 ===
+=== Unsigned overflow ===
+Input: 4294967295
+After addition: 0
+Unsigned check: 0
+
+=== Safe addition ===
+Safe result: 30
+Overflow detected
+Overflow detected
+
+=== Safe multiplication ===
+INT32_MAX squared: 4611686014132420609
+INT32_MIN squared: 4611686018427387904
+Signed input: 2147483647
+Signed check: 1
+
+=== gcc -O3 ===
+=== Unsigned overflow ===
+Input: 4294967295
+After addition: 0
+Unsigned check: 0
+
+=== Safe addition ===
+Safe result: 30
+Overflow detected
+Overflow detected
+
+=== Safe multiplication ===
+INT32_MAX squared: 4611686014132420609
+INT32_MIN squared: 4611686018427387904
+Signed input: 2147483647
+Signed check: 1
+
+=== clang -O0 ===
+=== Unsigned overflow ===
+Input: 4294967295
+After addition: 0
+Unsigned check: 0
+
+=== Safe addition ===
+Safe result: 30
+Overflow detected
+Overflow detected
+
+=== Safe multiplication ===
+INT32_MAX squared: 4611686014132420609
+INT32_MIN squared: 4611686018427387904
+Signed input: 2147483647
+Signed check: 0
+
+=== clang -O2 ===
+=== Unsigned overflow ===
+Input: 4294967295
+After addition: 0
+Unsigned check: 0
+
+=== Safe addition ===
+Safe result: 30
+Overflow detected
+Overflow detected
+
+=== Safe multiplication ===
+INT32_MAX squared: 4611686014132420609
+INT32_MIN squared: 4611686018427387904
+Signed input: 2147483647
+Signed check: 1
+
+=== clang -O3 ===
+=== Unsigned overflow ===
+Input: 4294967295
+After addition: 0
+Unsigned check: 0
+
+=== Safe addition ===
+Safe result: 30
+Overflow detected
+Overflow detected
+
+=== Safe multiplication ===
+INT32_MAX squared: 4611686014132420609
+INT32_MIN squared: 4611686018427387904
+Signed input: 2147483647
+Signed check: 1
+

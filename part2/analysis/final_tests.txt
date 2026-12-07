@@ -1,0 +1,410 @@
+./tests
+PASS: Ordinary matrix
+PASS: Negative values
+PASS: Matrix with ld > n
+PASS: Product trace
+PASS: Product trace with ld > n
+PASS: Empty matrix
+PASS: Empty product
+PASS: Single element
+PASS: Invalid tag
+PASS: Non-square matrix
+PASS: Invalid ld
+PASS: NULL arguments
+PASS: INT32_MAX values
+PASS: INT32_MIN values
+PASS: 128-bit product result
+PASS: Trace callback
+PASS: Product callback
+
+----------------------
+Total tests: 17
+Passed: 17
+Failed: 0
+./test_asm
+PASS: Ordinary trace
+PASS: Ordinary product trace
+PASS: Negative trace
+PASS: Negative product
+PASS: Trace with ld > n
+PASS: Product with ld > n
+PASS: INT32_MIN trace
+PASS: 128-bit product
+PASS: INT32_MAX trace
+PASS: INT32_MAX product
+PASS: Negative 128-bit product
+PASS: Single element trace
+PASS: Single element product
+PASS: Empty trace
+PASS: Empty product
+PASS: Invalid tag trace
+PASS: Invalid tag product
+PASS: Non-square trace
+PASS: Non-square product
+PASS: Invalid ld trace
+PASS: Invalid ld product
+PASS: NULL arguments trace
+PASS: NULL arguments product
+PASS: NULL matrix A
+PASS: NULL product matrix A
+PASS: NULL matrix B
+PASS: Storage overflow trace
+PASS: Storage overflow product
+PASS: Trace callback
+PASS: Product callback
+PASS: Multiple callback blocks
+PASS: Empty trace callback
+PASS: Empty product callback
+
+----------------------
+Total tests: 33
+Passed: 33
+Failed: 0
+./test_inline
+PASS: Ordinary trace
+PASS: Ordinary product trace
+PASS: Negative trace
+PASS: Negative product
+PASS: Trace with ld > n
+PASS: Product with ld > n
+PASS: INT32_MIN trace
+PASS: 128-bit product
+PASS: INT32_MAX trace
+PASS: INT32_MAX product
+PASS: Negative 128-bit product
+PASS: Single element trace
+PASS: Single element product
+PASS: Empty trace
+PASS: Empty product
+PASS: Invalid tag trace
+PASS: Invalid tag product
+PASS: Non-square trace
+PASS: Non-square product
+PASS: Invalid ld trace
+PASS: Invalid ld product
+PASS: NULL arguments trace
+PASS: NULL arguments product
+PASS: NULL matrix A
+PASS: NULL product matrix A
+PASS: NULL matrix B
+PASS: Storage overflow trace
+PASS: Storage overflow product
+PASS: Trace callback
+PASS: Product callback
+PASS: Multiple callback blocks
+PASS: Empty trace callback
+PASS: Empty product callback
+
+----------------------
+Total tests: 33
+Passed: 33
+Failed: 0
+./test_random
+Seed: 123456789
+Completed: 10000 / 100000
+Completed: 20000 / 100000
+Completed: 30000 / 100000
+Completed: 40000 / 100000
+Completed: 50000 / 100000
+Completed: 60000 / 100000
+Completed: 70000 / 100000
+Completed: 80000 / 100000
+Completed: 90000 / 100000
+Completed: 100000 / 100000
+
+--------------------------
+Random input sets: 100000
+Trace passed: 100000
+Product passed: 100000
+Total comparisons: 200000
+Failed: 0
+ALL RANDOM TESTS PASSED
+./test_abi
+=== Without callback ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+=== With callback ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+=== Empty matrices ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+=== Invalid arguments ===
+PASS: trace_ref
+PASS: trace_asm
+PASS: trace_inline
+PASS: trace_product_ref
+PASS: trace_product_asm
+PASS: trace_product_inline
+
+------------------------
+Total ABI tests: 24
+Passed: 24
+Failed: 0
+ALL ABI TESTS PASSED
+./test_hostile
+
+=== n=0, ld=3 ===
+PASS: trace_ref | done=0 | calls=1 | alignment_error=0
+PASS: trace_asm | done=0 | calls=1 | alignment_error=0
+PASS: trace_inline | done=0 | calls=1 | alignment_error=0
+PASS: trace_product_ref | done=0 | calls=1 | alignment_error=0
+PASS: trace_product_asm | done=0 | calls=1 | alignment_error=0
+PASS: trace_product_inline | done=0 | calls=1 | alignment_error=0
+
+=== n=1, ld=4 ===
+PASS: trace_ref | done=1 | calls=1 | alignment_error=0
+PASS: trace_asm | done=1 | calls=1 | alignment_error=0
+PASS: trace_inline | done=1 | calls=1 | alignment_error=0
+PASS: trace_product_ref | done=1 | calls=1 | alignment_error=0
+PASS: trace_product_asm | done=1 | calls=1 | alignment_error=0
+PASS: trace_product_inline | done=1 | calls=1 | alignment_error=0
+
+=== n=3, ld=6 ===
+PASS: trace_ref | done=3 | calls=1 | alignment_error=0
+PASS: trace_asm | done=3 | calls=1 | alignment_error=0
+PASS: trace_inline | done=3 | calls=1 | alignment_error=0
+PASS: trace_product_ref | done=9 | calls=1 | alignment_error=0
+PASS: trace_product_asm | done=9 | calls=1 | alignment_error=0
+PASS: trace_product_inline | done=9 | calls=1 | alignment_error=0
+
+=== n=63, ld=66 ===
+PASS: trace_ref | done=63 | calls=1 | alignment_error=0
+PASS: trace_asm | done=63 | calls=1 | alignment_error=0
+PASS: trace_inline | done=63 | calls=1 | alignment_error=0
+PASS: trace_product_ref | done=3969 | calls=1 | alignment_error=0
+PASS: trace_product_asm | done=3969 | calls=1 | alignment_error=0
+PASS: trace_product_inline | done=3969 | calls=1 | alignment_error=0
+
+=== n=64, ld=67 ===
+PASS: trace_ref | done=64 | calls=1 | alignment_error=0
+PASS: trace_asm | done=64 | calls=1 | alignment_error=0
+PASS: trace_inline | done=64 | calls=1 | alignment_error=0
+PASS: trace_product_ref | done=4096 | calls=1 | alignment_error=0
+PASS: trace_product_asm | done=4096 | calls=1 | alignment_error=0
+PASS: trace_product_inline | done=4096 | calls=1 | alignment_error=0
+
+=== n=65, ld=68 ===
+PASS: trace_ref | done=65 | calls=1 | alignment_error=0
+PASS: trace_asm | done=65 | calls=1 | alignment_error=0
+PASS: trace_inline | done=65 | calls=1 | alignment_error=0
+PASS: trace_product_ref | done=4225 | calls=2 | alignment_error=0
+PASS: trace_product_asm | done=4225 | calls=2 | alignment_error=0
+PASS: trace_product_inline | done=4225 | calls=2 | alignment_error=0
+
+=== n=128, ld=131 ===
+PASS: trace_ref | done=128 | calls=1 | alignment_error=0
+PASS: trace_asm | done=128 | calls=1 | alignment_error=0
+PASS: trace_inline | done=128 | calls=1 | alignment_error=0
+PASS: trace_product_ref | done=16384 | calls=4 | alignment_error=0
+PASS: trace_product_asm | done=16384 | calls=4 | alignment_error=0
+PASS: trace_product_inline | done=16384 | calls=4 | alignment_error=0
+
+--------------------------
+Total hostile callback tests: 42
+Passed: 42
+Failed: 0
+ALL HOSTILE CALLBACK TESTS PASSED
+./test_guard
+PASS: trace_ref n=1 ld=1 edge=left
+PASS: trace_asm n=1 ld=1 edge=left
+PASS: trace_inline n=1 ld=1 edge=left
+PASS: product_ref n=1 ld=1 edge=left
+PASS: product_asm n=1 ld=1 edge=left
+PASS: product_inline n=1 ld=1 edge=left
+PASS: trace_ref n=1 ld=1 edge=right
+PASS: trace_asm n=1 ld=1 edge=right
+PASS: trace_inline n=1 ld=1 edge=right
+PASS: product_ref n=1 ld=1 edge=right
+PASS: product_asm n=1 ld=1 edge=right
+PASS: product_inline n=1 ld=1 edge=right
+PASS: trace_ref n=1 ld=4 edge=left
+PASS: trace_asm n=1 ld=4 edge=left
+PASS: trace_inline n=1 ld=4 edge=left
+PASS: product_ref n=1 ld=4 edge=left
+PASS: product_asm n=1 ld=4 edge=left
+PASS: product_inline n=1 ld=4 edge=left
+PASS: trace_ref n=1 ld=4 edge=right
+PASS: trace_asm n=1 ld=4 edge=right
+PASS: trace_inline n=1 ld=4 edge=right
+PASS: product_ref n=1 ld=4 edge=right
+PASS: product_asm n=1 ld=4 edge=right
+PASS: product_inline n=1 ld=4 edge=right
+PASS: trace_ref n=3 ld=3 edge=left
+PASS: trace_asm n=3 ld=3 edge=left
+PASS: trace_inline n=3 ld=3 edge=left
+PASS: product_ref n=3 ld=3 edge=left
+PASS: product_asm n=3 ld=3 edge=left
+PASS: product_inline n=3 ld=3 edge=left
+PASS: trace_ref n=3 ld=3 edge=right
+PASS: trace_asm n=3 ld=3 edge=right
+PASS: trace_inline n=3 ld=3 edge=right
+PASS: product_ref n=3 ld=3 edge=right
+PASS: product_asm n=3 ld=3 edge=right
+PASS: product_inline n=3 ld=3 edge=right
+PASS: trace_ref n=3 ld=6 edge=left
+PASS: trace_asm n=3 ld=6 edge=left
+PASS: trace_inline n=3 ld=6 edge=left
+PASS: product_ref n=3 ld=6 edge=left
+PASS: product_asm n=3 ld=6 edge=left
+PASS: product_inline n=3 ld=6 edge=left
+PASS: trace_ref n=3 ld=6 edge=right
+PASS: trace_asm n=3 ld=6 edge=right
+PASS: trace_inline n=3 ld=6 edge=right
+PASS: product_ref n=3 ld=6 edge=right
+PASS: product_asm n=3 ld=6 edge=right
+PASS: product_inline n=3 ld=6 edge=right
+PASS: trace_ref n=16 ld=16 edge=left
+PASS: trace_asm n=16 ld=16 edge=left
+PASS: trace_inline n=16 ld=16 edge=left
+PASS: product_ref n=16 ld=16 edge=left
+PASS: product_asm n=16 ld=16 edge=left
+PASS: product_inline n=16 ld=16 edge=left
+PASS: trace_ref n=16 ld=16 edge=right
+PASS: trace_asm n=16 ld=16 edge=right
+PASS: trace_inline n=16 ld=16 edge=right
+PASS: product_ref n=16 ld=16 edge=right
+PASS: product_asm n=16 ld=16 edge=right
+PASS: product_inline n=16 ld=16 edge=right
+PASS: trace_ref n=16 ld=19 edge=left
+PASS: trace_asm n=16 ld=19 edge=left
+PASS: trace_inline n=16 ld=19 edge=left
+PASS: product_ref n=16 ld=19 edge=left
+PASS: product_asm n=16 ld=19 edge=left
+PASS: product_inline n=16 ld=19 edge=left
+PASS: trace_ref n=16 ld=19 edge=right
+PASS: trace_asm n=16 ld=19 edge=right
+PASS: trace_inline n=16 ld=19 edge=right
+PASS: product_ref n=16 ld=19 edge=right
+PASS: product_asm n=16 ld=19 edge=right
+PASS: product_inline n=16 ld=19 edge=right
+PASS: trace_ref n=32 ld=32 edge=left
+PASS: trace_asm n=32 ld=32 edge=left
+PASS: trace_inline n=32 ld=32 edge=left
+PASS: product_ref n=32 ld=32 edge=left
+PASS: product_asm n=32 ld=32 edge=left
+PASS: product_inline n=32 ld=32 edge=left
+PASS: trace_ref n=32 ld=32 edge=right
+PASS: trace_asm n=32 ld=32 edge=right
+PASS: trace_inline n=32 ld=32 edge=right
+PASS: product_ref n=32 ld=32 edge=right
+PASS: product_asm n=32 ld=32 edge=right
+PASS: product_inline n=32 ld=32 edge=right
+PASS: trace_ref n=32 ld=35 edge=left
+PASS: trace_asm n=32 ld=35 edge=left
+PASS: trace_inline n=32 ld=35 edge=left
+PASS: product_ref n=32 ld=35 edge=left
+PASS: product_asm n=32 ld=35 edge=left
+PASS: product_inline n=32 ld=35 edge=left
+PASS: trace_ref n=32 ld=35 edge=right
+PASS: trace_asm n=32 ld=35 edge=right
+PASS: trace_inline n=32 ld=35 edge=right
+PASS: product_ref n=32 ld=35 edge=right
+PASS: product_asm n=32 ld=35 edge=right
+PASS: product_inline n=32 ld=35 edge=right
+PASS: trace_ref n=65 ld=65 edge=left
+PASS: trace_asm n=65 ld=65 edge=left
+PASS: trace_inline n=65 ld=65 edge=left
+PASS: product_ref n=65 ld=65 edge=left
+PASS: product_asm n=65 ld=65 edge=left
+PASS: product_inline n=65 ld=65 edge=left
+PASS: trace_ref n=65 ld=65 edge=right
+PASS: trace_asm n=65 ld=65 edge=right
+PASS: trace_inline n=65 ld=65 edge=right
+PASS: product_ref n=65 ld=65 edge=right
+PASS: product_asm n=65 ld=65 edge=right
+PASS: product_inline n=65 ld=65 edge=right
+PASS: trace_ref n=65 ld=68 edge=left
+PASS: trace_asm n=65 ld=68 edge=left
+PASS: trace_inline n=65 ld=68 edge=left
+PASS: product_ref n=65 ld=68 edge=left
+PASS: product_asm n=65 ld=68 edge=left
+PASS: product_inline n=65 ld=68 edge=left
+PASS: trace_ref n=65 ld=68 edge=right
+PASS: trace_asm n=65 ld=68 edge=right
+PASS: trace_inline n=65 ld=68 edge=right
+PASS: product_ref n=65 ld=68 edge=right
+PASS: product_asm n=65 ld=68 edge=right
+PASS: product_inline n=65 ld=68 edge=right
+
+-------------------------
+Total guard page tests: 120
+Passed: 120
+Failed: 0
+ALL GUARD PAGE TESTS PASSED
+python3 test_cli.py
+PASS: asm: empty matrix
+PASS: asm: empty product
+PASS: asm: single element
+PASS: asm: single product
+PASS: asm: ordinary trace
+PASS: asm: ld > n
+PASS: asm: padded product
+PASS: asm: INT32_MIN
+PASS: asm: INT32_MAX
+PASS: asm: 128-bit product
+PASS: asm: full int32 range
+PASS: inline: empty matrix
+PASS: inline: empty product
+PASS: inline: single element
+PASS: inline: single product
+PASS: inline: ordinary trace
+PASS: inline: ld > n
+PASS: inline: padded product
+PASS: inline: INT32_MIN
+PASS: inline: INT32_MAX
+PASS: inline: 128-bit product
+PASS: inline: full int32 range
+PASS: ref: empty matrix
+PASS: ref: empty product
+PASS: ref: single element
+PASS: ref: single product
+PASS: ref: ordinary trace
+PASS: ref: ld > n
+PASS: ref: padded product
+PASS: ref: INT32_MIN
+PASS: ref: INT32_MAX
+PASS: ref: 128-bit product
+PASS: ref: full int32 range
+PASS: Non-square matrix
+PASS: Zero rows only
+PASS: Zero columns only
+PASS: Invalid ld
+PASS: Minimum greater than maximum
+PASS: Negative rows
+PASS: Negative columns
+PASS: Invalid implementation
+PASS: Unknown option
+PASS: Missing argument
+PASS: Non-numeric argument
+PASS: Invalid numeric suffix
+PASS: Value above INT32_MAX
+PASS: Value below INT32_MIN
+PASS: Invalid seed
+PASS: Seed overflow
+PASS: Dimension overflow
+PASS: Allocation element count overflow
+PASS: Allocation byte size overflow
+PASS: Trace reproducibility
+PASS: Product reproducibility
+
+--------------------------
+Total CLI tests: 54
+Passed: 54
+Failed: 0
+ALL CLI TESTS PASSED

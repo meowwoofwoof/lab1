@@ -1,0 +1,9 @@
+*.o
+*.a
+*.so
+*.pyc
+__pycache__/
+core
+core.*
+*.tar.gz
+*.zip

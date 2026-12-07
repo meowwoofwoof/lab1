@@ -1,0 +1,18 @@
+
+main:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+000000000040105c <solve_base>:
+  40105c:	31 c0                	xor    eax,eax
+  40105e:	b9 20 00 00 00       	mov    ecx,0x20
+
+0000000000401063 <solve_base.count_loop>:
+  401063:	89 fa                	mov    edx,edi
+  401065:	83 e2 01             	and    edx,0x1
+  401068:	01 d0                	add    eax,edx
+  40106a:	d1 ef                	shr    edi,1
+  40106c:	ff c9                	dec    ecx
+  40106e:	75 f3                	jne    401063 <solve_base.count_loop>
+  401070:	c3                   	ret

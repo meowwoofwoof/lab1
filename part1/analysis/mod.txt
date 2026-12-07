@@ -1,0 +1,28 @@
+
+main:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000401071 <solve_mod>:
+  401071:	55                   	push   rbp
+  401072:	48 89 e5             	mov    rbp,rsp
+  401075:	53                   	push   rbx
+  401076:	48 83 ec 08          	sub    rsp,0x8
+  40107a:	85 ff                	test   edi,edi
+  40107c:	74 10                	je     40108e <solve_mod.zero>
+  40107e:	89 fb                	mov    ebx,edi
+  401080:	83 e3 01             	and    ebx,0x1
+  401083:	d1 ef                	shr    edi,1
+  401085:	e8 e7 ff ff ff       	call   401071 <solve_mod>
+  40108a:	01 d8                	add    eax,ebx
+  40108c:	eb 02                	jmp    401090 <solve_mod.return>
+
+000000000040108e <solve_mod.zero>:
+  40108e:	31 c0                	xor    eax,eax
+
+0000000000401090 <solve_mod.return>:
+  401090:	48 83 c4 08          	add    rsp,0x8
+  401094:	5b                   	pop    rbx
+  401095:	5d                   	pop    rbp
+  401096:	c3                   	ret

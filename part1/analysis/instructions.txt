@@ -1,0 +1,6 @@
+Input: 13
+solve_base: 195 instructions
+solve_mod: 75 instructions
+Input: 4294967295
+solve_base: 195 instructions
+solve_mod: 523 instructions

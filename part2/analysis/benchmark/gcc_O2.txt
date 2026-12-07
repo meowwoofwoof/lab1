@@ -1,0 +1,97 @@
+Matrix benchmark
+Seed: 42
+Repeats: 7
+Measurement: median
+Callback: disabled
+
+============================
+Matrix: 16 x 16
+LD: 19
+Trace iterations: 62500
+Product iterations: 3906
+
+Ordinary trace
+Method             Time (ns)      Speedup
+C                      22.22       1.000x
+NASM                   23.92       0.929x
+Inline ASM             19.09       1.164x
+
+Trace of product
+Method             Time (ns)      Speedup
+C                     312.21       1.000x
+NASM                  904.31       0.345x
+Inline ASM            529.53       0.590x
+
+============================
+Matrix: 64 x 64
+LD: 67
+Trace iterations: 15625
+Product iterations: 244
+
+Ordinary trace
+Method             Time (ns)      Speedup
+C                     110.52       1.000x
+NASM                  104.94       1.053x
+Inline ASM             76.16       1.451x
+
+Trace of product
+Method             Time (ns)      Speedup
+C                    5804.37       1.000x
+NASM                15656.79       0.371x
+Inline ASM           6510.68       0.892x
+
+============================
+Matrix: 128 x 128
+LD: 131
+Trace iterations: 7812
+Product iterations: 61
+
+Ordinary trace
+Method             Time (ns)      Speedup
+C                     140.65       1.000x
+NASM                  139.41       1.009x
+Inline ASM            128.98       1.091x
+
+Trace of product
+Method             Time (ns)      Speedup
+C                   19118.98       1.000x
+NASM                50785.18       0.376x
+Inline ASM          24567.38       0.778x
+
+============================
+Matrix: 256 x 256
+LD: 259
+Trace iterations: 3906
+Product iterations: 15
+
+Ordinary trace
+Method             Time (ns)      Speedup
+C                     271.08       1.000x
+NASM                  272.19       0.996x
+Inline ASM            258.11       1.050x
+
+Trace of product
+Method             Time (ns)      Speedup
+C                   78337.00       1.000x
+NASM               202538.33       0.387x
+Inline ASM         102743.93       0.762x
+
+============================
+Matrix: 512 x 512
+LD: 515
+Trace iterations: 1953
+Product iterations: 3
+
+Ordinary trace
+Method             Time (ns)      Speedup
+C                     590.62       1.000x
+NASM                  568.21       1.039x
+Inline ASM            538.33       1.097x
+
+Trace of product
+Method             Time (ns)      Speedup
+C                  385660.33       1.000x
+NASM               863606.33       0.447x
+Inline ASM         473611.33       0.814x
+
+BENCHMARK COMPLETED

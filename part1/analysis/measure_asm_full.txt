@@ -1,0 +1,1096 @@
+
+Input: 13
+
+Breakpoint -1, _start () at main.asm:110
+110	    call check_one
+
+Breakpoint -2, solve_base () at main.asm:153
+153	    xor eax, eax
+154	    mov ecx, 32
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+164	    ret
+check_one () at main.asm:132
+132	    mov [res_base], al
+solve_base: 195 instructions
+
+Breakpoint -3, _start () at main.asm:110
+110	    call check_one
+
+Breakpoint -4, solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+200	    xor eax, eax
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+check_one () at main.asm:136
+136	    mov [res_mod], al
+solve_mod: 75 instructions
+
+Input: 4294967295
+
+Breakpoint -5, _start () at main.asm:110
+110	    call check_one
+
+Breakpoint -6, solve_base () at main.asm:153
+153	    xor eax, eax
+154	    mov ecx, 32
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+157	    mov edx, edi
+158	    and edx, 1
+159	    add eax, edx
+160	    shr edi, 1
+161	    dec ecx
+162	    jnz .count_loop
+164	    ret
+check_one () at main.asm:132
+132	    mov [res_base], al
+solve_base: 195 instructions
+
+Breakpoint -7, _start () at main.asm:110
+110	    call check_one
+
+Breakpoint -8, solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+186	    mov ebx, edi
+187	    and ebx, 1
+190	    shr edi, 1
+193	    call solve_mod
+solve_mod () at main.asm:175
+175	    push rbp
+176	    mov rbp, rsp
+178	    push rbx
+179	    sub rsp, 8
+182	    test edi, edi
+183	    jz .zero
+200	    xor eax, eax
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+solve_mod () at main.asm:196
+196	    add eax, ebx
+197	    jmp .return
+203	    add rsp, 8
+204	    pop rbx
+205	    pop rbp
+206	    ret
+check_one () at main.asm:136
+136	    mov [res_mod], al
+solve_mod: 523 instructions

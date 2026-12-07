@@ -1,0 +1,17 @@
+
+Relocation section '.rela.debug_aranges' at offset 0x6b0 contains 2 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+0000000000000006  000000040000000a R_X86_64_32            0000000000000000 .debug_info + 0
+0000000000000010  0000000200000001 R_X86_64_64            0000000000000000 .text + 0
+
+Relocation section '.rela.debug_info' at offset 0x750 contains 5 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+0000000000000006  000000050000000a R_X86_64_32            0000000000000000 .debug_abbrev + 0
+000000000000000c  0000000200000001 R_X86_64_64            0000000000000000 .text + 0
+0000000000000014  0000000200000001 R_X86_64_64            0000000000000000 .text + 239
+000000000000001c  000000060000000a R_X86_64_32            0000000000000000 .debug_line + 0
+0000000000000056  0000000200000001 R_X86_64_64            0000000000000000 .text + 0
+
+Relocation section '.rela.debug_line' at offset 0x8e0 contains 1 entry:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+000000000000002e  0000000200000001 R_X86_64_64            0000000000000000 .text + 0

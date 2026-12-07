@@ -1,0 +1,4 @@
+-rwxrwxr-x 1 nazarova nazarova 21K Dec  7 15:13 lab_dynamic
+-rwxrwxr-x 1 nazarova nazarova 23K Dec  7 15:13 lab_static
+-rw-rw-r-- 1 nazarova nazarova 11K Dec  7 15:12 liblab.a
+-rwxrwxr-x 1 nazarova nazarova 18K Dec  7 15:12 liblab.so
